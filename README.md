@@ -1,7 +1,7 @@
 ![](https://githubcard.com/vx-monika.svg?d=YlOIbKN1g_vI)
 # Hello, there! I am Monika!
 
-# I am a programmer and an intermediate learner of hacking and stuff
+# I am just a person with taste on malware analysis
 
 ### My main languages
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)&nbsp;
